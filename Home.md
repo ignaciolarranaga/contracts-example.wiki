@@ -32,6 +32,9 @@ mutation CreateSampleProfiles {
 ## Create Jobs
 
 Let's first login as John and create some jobs from him:
+
+<img width="1727" alt="Login as John" src="https://user-images.githubusercontent.com/15932965/209445874-9ef61eba-ce73-413e-8b13-ca779cd0a7ce.png">
+
 ```
 mutation CreateSampleJobsForJohn {
   job1: createJob(input: {description: "Develop the PoC", price: 8000}) {
