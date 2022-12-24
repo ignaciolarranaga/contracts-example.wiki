@@ -67,7 +67,7 @@ mutation CreateSampleJobsForJoe {
 }
 ```
 
-3. Create Contracts
+## 3. Create Contracts
 Now we are ready to create some contracts between the clients and contractors. Let's start with John:
 ```
 mutation CreateAContract {
