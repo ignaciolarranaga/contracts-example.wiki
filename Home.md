@@ -8,8 +8,8 @@ Briefly, we will:
 4. **Make Deposits** (to pay for the jobs in the contracts)
 5. **Pay Jobs**
 6. **Check Jobs and Contracts**
-7. **Get Best Profession**
-8. **Get Best Clients**
+7. **Get the Best Profession**
+8. **Get the Best Clients**
 
 ## 1. Create Sample Profiles
 
@@ -179,7 +179,7 @@ query ListPaidJobs {
 ```
 <img width="1726" alt="John Jobs Status" src="https://user-images.githubusercontent.com/15932965/209447857-0d1ffbc7-ee6d-47b9-971e-95ad0bf29b7d.png">
 
-## 7. Get Best Profession
+## 7. Get the Best Profession
 Now that all the jobs are paid we can check the best profession with a query like this:
 ```
 query GetBestProfession {
@@ -188,7 +188,7 @@ query GetBestProfession {
 ```
 <img width="1726" alt="Best Profession" src="https://user-images.githubusercontent.com/15932965/209447928-bdcef2d9-9806-4e75-9ad7-73b7f5214eac.png">
 
-## 8. Get Best Clients
+## 8. Get the Best Clients
 Also we can check the best clients with a query like the following:
 ```
 query GetBestClients {
