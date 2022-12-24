@@ -164,3 +164,16 @@ query GetAContract {
 }
 ```
 <img width="1726" alt="John Contract Status" src="https://user-images.githubusercontent.com/15932965/209447798-8833abfd-f0cc-47bc-bc4d-daff5346a0e6.png">
+
+And the jobs with:
+```
+query ListPaidJobs {
+  listJobs(filter: {paid: true}) {
+    items {
+      id, description, clientId, price, paid, paymentDate, createdBy, createdAt, lastModifiedBy, lastModifiedAt
+    }
+  }
+}
+```
+<img width="1726" alt="John Jobs Status" src="https://user-images.githubusercontent.com/15932965/209447857-0d1ffbc7-ee6d-47b9-971e-95ad0bf29b7d.png">
+
