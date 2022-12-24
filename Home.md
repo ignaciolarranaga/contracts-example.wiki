@@ -28,3 +28,31 @@ mutation CreateSampleProfiles {
 ```
 
 <img width="1726" alt="Sample Profiles Creation" src="https://user-images.githubusercontent.com/15932965/209445353-94848b34-2554-4ba3-901c-b472254431ab.png">
+
+## Create Jobs
+
+Let's first login as John and create some jobs from him:
+```
+mutation CreateSampleJobsForJohn {
+  job1: createJob(input: {description: "Develop the PoC", price: 8000}) {
+    id, description, clientId, contractorId, contractId, price, paid, paymentDate, createdBy, createdAt, lastModifiedBy, lastModifiedAt
+  }
+
+  job2: createJob(input: {description: "Add Integration Tests", price: 2000}) {
+    id, description, clientId, contractorId, contractId, price, paid, paymentDate, createdBy, createdAt, lastModifiedBy, lastModifiedAt
+  }
+}
+```
+
+<img width="1725" alt="John Jobs" src="https://user-images.githubusercontent.com/15932965/209445545-a7d2cde6-62d1-426b-a19a-a0e020893d6f.png">
+
+Later same as Joe:
+```
+mutation CreateSampleJobsForJoe {
+  job3: createJob(input: {description: "Manage the Project", price: 5000}) {
+    id, description, clientId, contractorId, contractId, price, paid, paymentDate, createdBy, createdAt, lastModifiedBy, lastModifiedAt
+  }
+}
+```
+
+<img width="1725" alt="Joe Jobs" src="https://user-images.githubusercontent.com/15932965/209445827-b87f39d8-a1d8-446f-9ba0-554a328dac70.png">
