@@ -86,3 +86,14 @@ mutation CreateAContract {
   }
 }
 ```
+
+You can also list the contracts for either of the users with the following query:
+```
+query ListContracts {
+  listContracts(filter: { unterminated: true }) {
+    items {
+      id, clientId, contractorId, terms, status, jobIds, createdAt, createdBy, lastModifiedAt, lastModifiedBy
+    }
+  }
+}
+```
