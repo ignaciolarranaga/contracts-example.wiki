@@ -6,6 +6,7 @@ Briefly, we will:
 2. **Create Jobs** (using 2 sample client profiles)
 3. **Create Contracts** (using the previously created jobs and some of the contractor profiles)
 4. **Make Deposits** (to pay for the jobs in the contracts)
+5. **Pay Jobs**
 
 ## 1. Create Sample Profiles
 
@@ -138,3 +139,16 @@ mutation MakeADeposit {
 
 Let's go up to 10k so we have enough money to pay all its jobs.
 Let's do the same for Joe (i.e. execute the query logged as Joe) up to 5k because of the same.
+
+## 5. Pay Jobs
+
+We will now pay for all the jobs in all the contracts of all the clients with queries like the following:
+```
+mutation PayJob {
+  payJob(id: "1e62cc68-ffa0-4492-b433-2fa8d2903d11") {
+    id, description, clientId, contractorId, price, paid, paymentDate, createdBy, createdAt. lastModifiedBy, lastModifiedAt
+  }
+}
+```
+<img width="1725" alt="John  Payment" src="https://user-images.githubusercontent.com/15932965/209447641-06f2c073-a5e6-4eaa-843e-c549ca50a8b9.png">
+
