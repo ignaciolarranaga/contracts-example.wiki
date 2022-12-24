@@ -1,6 +1,6 @@
 # Contracts Example Sample Use Cases
 
-## Create Sample Profiles
+## 1. Create Sample Profiles
 
 Let's start by creating a few users using the GraphQL API:
 ```
@@ -29,7 +29,16 @@ mutation CreateSampleProfiles {
 
 <img width="1726" alt="Sample Profiles Creation" src="https://user-images.githubusercontent.com/15932965/209445353-94848b34-2554-4ba3-901c-b472254431ab.png">
 
-## Create Jobs
+You can also get those profiles with a query like this:
+```
+query GetProfile {
+  getProfile(id: "john") {
+    id, firstName, lastName, profession, type, balance, amountDue, maxDeposit, createdBy, createdAt, lastModifiedBy, lastModifiedAt
+  }
+}
+```
+
+## 2. Create Jobs
 
 Let's first login as John and create some jobs from him:
 
@@ -57,5 +66,3 @@ mutation CreateSampleJobsForJoe {
   }
 }
 ```
-
-<img width="1725" alt="Joe Jobs" src="https://user-images.githubusercontent.com/15932965/209445827-b87f39d8-a1d8-446f-9ba0-554a328dac70.png">
