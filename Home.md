@@ -1,6 +1,6 @@
 # Contracts Example Sample Use Cases
 
-## Create Users
+## Create Sample Profiles
 
 Let's start by creating a few users using the GraphQL API:
 ```
@@ -26,3 +26,5 @@ mutation CreateSampleProfiles {
   }
 }
 ```
+
+<img width="1726" alt="Sample Profiles Creation" src="https://user-images.githubusercontent.com/15932965/209445353-94848b34-2554-4ba3-901c-b472254431ab.png">
