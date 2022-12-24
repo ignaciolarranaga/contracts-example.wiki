@@ -67,6 +67,17 @@ mutation CreateSampleJobsForJoe {
 }
 ```
 
+You can also get a list of the unpaid jobs with a query like this one:
+```
+query ListUnpaidJobs {
+  listJobs(filter: {paid: false}) {
+    items {
+      id, description, clientId, price, paid, paymentDate, createdBy, createdAt, lastModifiedBy, lastModifiedAt
+    }
+  }
+}
+```
+
 ## 3. Create Contracts
 Now we are ready to create some contracts between the clients and contractors. Let's start with John:
 ```
