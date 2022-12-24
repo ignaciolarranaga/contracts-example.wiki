@@ -7,6 +7,7 @@ Briefly, we will:
 3. **Create Contracts** (using the previously created jobs and some of the contractor profiles)
 4. **Make Deposits** (to pay for the jobs in the contracts)
 5. **Pay Jobs**
+6. **Check Jobs and Contracts**
 
 ## 1. Create Sample Profiles
 
@@ -152,3 +153,14 @@ mutation PayJob {
 ```
 <img width="1725" alt="John  Payment" src="https://user-images.githubusercontent.com/15932965/209447641-06f2c073-a5e6-4eaa-843e-c549ca50a8b9.png">
 
+## 6. Check Jobs and Contracts
+
+We can now check the status of the contracts with queries like the following:
+```
+query GetAContract {
+  getContract(id: "20608d63-74b5-430f-92b3-3e695b0079f9") {
+    id, clientId, contractorId, jobIds, status, terms, createdBy, createdAt, lastModifiedAt, lastModifiedBy
+  }
+}
+```
+<img width="1726" alt="John Contract Status" src="https://user-images.githubusercontent.com/15932965/209447798-8833abfd-f0cc-47bc-bc4d-daff5346a0e6.png">
