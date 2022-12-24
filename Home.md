@@ -66,3 +66,23 @@ mutation CreateSampleJobsForJoe {
   }
 }
 ```
+
+3. Create Contracts
+Now we are ready to create some contracts between the clients and contractors. Let's start with John:
+```
+mutation CreateAContract {
+  createContract(input: {contractorId: "jane", jobIds: ["d5dc8b86-6cef-4ff5-84f6-5e7cb7f1db2d", "1e62cc68-ffa0-4492-b433-2fa8d2903d11"], terms: "None"}) {
+    id, clientId, contractorId, jobIds, terms, status, createdBy, createdAt, lastModifiedBy, lastModifiedAt
+  }
+}
+```
+<img width="1728" alt="John Contracts" src="https://user-images.githubusercontent.com/15932965/209447116-3ae2427d-da68-47df-b497-dcc70e7cf8af.png">
+
+And later create another for Joe:
+```
+mutation CreateAContract {
+  createContract(input: {contractorId: "jennifer", jobIds: ["f4eb77fe-9864-47dd-b941-d591fb5a4e12"], terms: "None"}) {
+    id, clientId, contractorId, jobIds, terms, status, createdBy, createdAt, lastModifiedBy, lastModifiedAt
+  }
+}
+```
