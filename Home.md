@@ -9,6 +9,7 @@ Briefly, we will:
 5. **Pay Jobs**
 6. **Check Jobs and Contracts**
 7. **Get Best Profession**
+8. **Get Best Clients**
 
 ## 1. Create Sample Profiles
 
@@ -186,3 +187,17 @@ query GetBestProfession {
 }
 ```
 <img width="1726" alt="Best Profession" src="https://user-images.githubusercontent.com/15932965/209447928-bdcef2d9-9806-4e75-9ad7-73b7f5214eac.png">
+
+## 8. Get Best Clients
+Also we can check the best clients with a query like the following:
+```
+query GetBestClients {
+  bestClients {
+    items {
+      id, fullName, paid
+    }
+  }
+}
+```
+<img width="1725" alt="Best Clients" src="https://user-images.githubusercontent.com/15932965/209447982-ca0c7e72-e167-4cee-b6b2-dbe368b33780.png">
+
