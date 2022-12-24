@@ -1,4 +1,11 @@
-# Contracts Example Sample Use Cases
+# Contracts Example - Sample Use Case
+
+This use case gets over the flow using the different GraphQL queries implemented.
+Briefly, we will:
+1. **Create Sample Profiles** (used to design the scenarios)
+2. **Create Jobs** (using 2 sample client profiles)
+3. **Create Contracts** (using the previously created jobs and some of the contractor profiles)
+4. **Make Deposits** (to pay for the jobs in the contracts)
 
 ## 1. Create Sample Profiles
 
@@ -115,3 +122,19 @@ query GetAContract {
   }
 }
 ```
+
+## 4. Make Deposits
+
+We will make several deposits on both client profiles to have enough balance to pay for the jobs in the following step.
+Let's start with John:
+```
+mutation MakeADeposit {
+  makeProfileDeposit(input: {amount: 2500}) {
+    id, firstName, lastName, profession, type, balance
+  }
+}
+```
+<img width="1724" alt="John Deposit" src="https://user-images.githubusercontent.com/15932965/209447515-4b038519-58f4-4018-bfa3-ce901a231ae1.png">
+
+Let's go up to 10k so we have enough money to pay all its jobs.
+Let's do the same for Joe (i.e. execute the query logged as Joe) up to 5k because of the same.
